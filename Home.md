@@ -10,3 +10,5 @@ Also, some codes are industry created such as 937APressure.vi, which is for a pa
 
 The following is a screenshot of the code:
 ![Screenshot of LabView Code](https://github.com/kostdiek/LabView-Controls-AMS/blob/master/Controls_LV16/Screenshot2.jpg)
+
+There are multiple windows open in this screenshot. The white background window has the critical components and can also open the other windows on command. The grey, green, and blue windows are separate codes for controlling components needed only during an experiment. 
