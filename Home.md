@@ -5,3 +5,8 @@ LabView Controls for the AMS beam line as of April 21, 2016. Many of the compone
 Many of these files were initially written by Daniel Robertson, then edited by Matthew Bowers, and then edited by me. In my edits, I wanted to be able to separate controls that needed to be running constant versus those that only needed to be running during an experiment.
 
 Briefly the file CriticalComponents.vi handles things like vacuum readings, gate valves, and the Wien Filter (things that rely on the vacuum reading being within a certain range). DetectorOnly.vi handles changing the voltage on the two detectors (PGAC and IC). ShieldOnly.vi handles the moving of the shield. SCOnly.vi handles things in the scattering chamber (the target ladder and the silicon detector). WriteGlobalVariables.vi handles writing some values to a text file. If you save the text file in Dropbox, for example, you can access this information away from the computer/campus. There is also ways to, within the program, email or text group members with issues or if the vacuum readings change from "good" (within range) to "bad" (out of range) or vis-versus. 
+
+Also, some codes are industry created such as 937APressure.vi, which is for a particular vacuum indicator. 
+
+The following is a screenshot of the code:
+![Screenshot of LabView Code](https://github.com/kostdiek/LabView-Controls-AMS/blob/master/Controls_LV16/Screenshot2.jpg)
